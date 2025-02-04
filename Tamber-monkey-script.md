@@ -1,5 +1,6 @@
 Welcome to the tdv-tampermonkey-script wiki!
-// ==UserScript==
+
+`// ==UserScript==
 // @name         TradingView Random Replay & Auto Scale Buttons
 // @namespace    http://tampermonkey.net/
 // @version      1.0
@@ -205,4 +206,8 @@ Welcome to the tdv-tampermonkey-script wiki!
     }
     waitForBody();
 
-})();
+})();`
+
+
+
+
